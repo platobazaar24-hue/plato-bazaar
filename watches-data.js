@@ -84,7 +84,6 @@ const WATCHES = [
   { code: "2082", en: "Earnshaw Minted Gold", ar: "Earnshaw Minted Gold", price: "AED 1,050", image: "assets/watches/2082.jpg" },
   { code: "2083", en: "Earnshaw Slate Design", ar: "Earnshaw Slate Design", price: "AED 1,050", image: "assets/watches/2083.jpg" },
   { code: "2084", en: "Earnshaw Vivid Blue", ar: "Earnshaw Vivid Blue", price: "AED 1,050", image: "assets/watches/2084.jpg" },
-  { code: "2085", en: "Ciloa", ar: "Ciloa", price: "AED 300", image: "assets/watches/2085.jpg" },
 ];
 
 const grid = document.getElementById("watchGrid");
