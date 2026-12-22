@@ -108,7 +108,7 @@ WATCHES.forEach(w => {
   bilingual(make("h3", "", card), w.en, w.ar);
   make("p", "", card).textContent = (w.price ? w.price + " · " : "") + "#" + w.code;
   const ask = make("a", "button button-gold", card);
-  ask.href = "https://wa.me/971582021915?text=" + encodeURIComponent("Hello, I'm interested in: " + w.en + " (#" + w.code + ")");
+  ask.href = "https://wa.me/971565663338?text=" + encodeURIComponent("Hello, I'm interested in: " + w.en + " (#" + w.code + ")");
   ask.target = "_blank";
   ask.rel = "noopener";
   bilingual(ask, "Ask on WhatsApp", "استفسر عبر واتساب");
