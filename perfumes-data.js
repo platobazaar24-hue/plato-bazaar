@@ -1,6 +1,13 @@
 const PERFUMES = [
+  { code: "3001", en: "Librre Intense", price: "AED 70", image: "assets/perfumes/3001.jpg" },
+  { code: "3002", en: "Prada Paradoxe", price: "AED 70", image: "assets/perfumes/3002.jpg" },
+  { code: "3003", en: "Burberry Her", price: "AED 70", image: "assets/perfumes/3003.jpg" },
+  { code: "3004", en: "Flora By Gucci", price: "AED 70", image: "assets/perfumes/3004.jpg" },
   { code: "3005", en: "Imperial Valley", price: "AED 70", image: "assets/perfumes/3005.jpg" },
   { code: "3006", en: "Arabian Tonka", price: "AED 70", image: "assets/perfumes/3006.jpg" },
+  { code: "3007", en: "Kurkdjian 724", price: "AED 70", image: "assets/perfumes/3007.jpg" },
+  { code: "3008", en: "Milesime Imperial", price: "AED 70", image: "assets/perfumes/3008.jpg" },
+  { code: "3009", en: "Baccarat Rouge", price: "AED 70", image: "assets/perfumes/3009.jpg" },
   { code: "3010", en: "Velvet Aroma", price: "AED 70", image: "assets/perfumes/3010.jpg" },
 ];
 
