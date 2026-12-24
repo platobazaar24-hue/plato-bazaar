@@ -9,7 +9,7 @@ const BOXES = [
   { code: "B8", en: "Box 8", ar: "بوكس 8", price: "AED 400", image: "assets/boxes/box8.jpg" },
   { code: "B9", en: "Box 9", ar: "بوكس 9", price: "AED 450", image: "assets/boxes/box9.jpg" },
   { code: "B10", en: "Box 10", ar: "بوكس 10", price: "AED 250", image: "assets/boxes/box10.jpg" },
-  { code: "B11", en: "Box 11", ar: "بوكس 11", price: "AED 1200", image: "assets/boxes/box11.jpg" },
+  { code: "B11", en: "Box 11", ar: "بوكس 11", price: "AED 1200", image: "assets/boxes/box 11.jpg" },
 ];
 
 const grid = document.getElementById("boxGrid");
