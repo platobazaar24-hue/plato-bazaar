@@ -1,14 +1,15 @@
 const BOXES = [
-  { code: "B1", en: "Box 1", ar: "بوكس 1", price: "AED 500", image: "assets/boxes/box1.jpg" },
-  { code: "B2", en: "Box 2", ar: "بوكس 2", price: "AED 1050", image: "assets/boxes/box2.jpg" },
-  { code: "B3", en: "Box 3", ar: "بوكس 3", price: "AED 400", image: "assets/boxes/box3.jpg" },
-  { code: "B4", en: "Box 4", ar: "بوكس 4", price: "AED 550", image: "assets/boxes/box4.jpg" },
-  { code: "B5", en: "Box 5", ar: "بوكس 5", price: "AED 600", image: "assets/boxes/box5.jpg" },
-  { code: "B6", en: "Box 6", ar: "بوكس 6", price: "AED 410", image: "assets/boxes/box6.jpg" },
-  { code: "B7", en: "Box 7", ar: "بوكس 7", price: "AED 1200", image: "assets/boxes/box7.jpg" },
-  { code: "B8", en: "Box 8", ar: "بوكس 8", price: "AED 450", image: "assets/boxes/box8.jpg" },
-  { code: "B9", en: "Box 9", ar: "بوكس 9", price: "AED 493", image: "assets/boxes/box9.jpg" },
-  { code: "B10", en: "Box 10", ar: "بوكس 10", price: "AED 300", image: "assets/boxes/box10.jpg" },
+  { code: "B1", en: "Box 1", ar: "بوكس 1", price: "AED 450", image: "assets/boxes/box1.jpg" },
+  { code: "B2", en: "Box 2", ar: "بوكس 2", price: "AED 1000", image: "assets/boxes/box2.jpg" },
+  { code: "B3", en: "Box 3", ar: "بوكس 3", price: "AED 350", image: "assets/boxes/box3.jpg" },
+  { code: "B4", en: "Box 4", ar: "بوكس 4", price: "AED 500", image: "assets/boxes/box4.jpg" },
+  { code: "B5", en: "Box 5", ar: "بوكس 5", price: "AED 550", image: "assets/boxes/box5.jpg" },
+  { code: "B6", en: "Box 6", ar: "بوكس 6", price: "AED 360", image: "assets/boxes/box6.jpg" },
+  { code: "B7", en: "Box 7", ar: "بوكس 7", price: "AED 1150", image: "assets/boxes/box7.jpg" },
+  { code: "B8", en: "Box 8", ar: "بوكس 8", price: "AED 400", image: "assets/boxes/box8.jpg" },
+  { code: "B9", en: "Box 9", ar: "بوكس 9", price: "AED 450", image: "assets/boxes/box9.jpg" },
+  { code: "B10", en: "Box 10", ar: "بوكس 10", price: "AED 250", image: "assets/boxes/box10.jpg" },
+  { code: "B11", en: "Box 11", ar: "بوكس 11", price: "AED 1200", image: "assets/boxes/box11.jpg" },
 ];
 
 const grid = document.getElementById("boxGrid");
